@@ -1,0 +1,1 @@
+This is a simple java contact search system uses binary search to quickly find contact by name from a sorted lis

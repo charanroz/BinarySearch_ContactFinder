@@ -4,7 +4,6 @@ public class Main {
 
     public static void main(String[] args) {
 
-        // MUST be sorted alphabetically
         Contact[] contacts = {
                 new Contact("Adharsh","6789564567"),
                 new Contact("Bhuvana","6787844567"),
